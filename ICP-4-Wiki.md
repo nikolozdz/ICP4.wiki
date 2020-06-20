@@ -16,4 +16,20 @@
 
 ## Task 2 and 3 - Accuracy
 
-### In this task we had to train the data and predict the accuracy of our models with two different method one using Naive Bayes - GaussianNB and other with SVM method. In this 
+### In this task we had to train the data and predict the accuracy of our models with two different method one using Naive Bayes - GaussianNB and other with SVM method. So I am doing similar steps which I did in Task 1 - Training the Type column and fitting them to the models. Below are the results of what accuracy I got by doing so.
+
+## Task 2 results
+![](https://github.com/nikolozdz/ICP4/blob/master/documentation/task%202.png?raw=true)
+
+### Accuracy I got in this model is 31% 
+
+## Task 3 results
+![](https://github.com/nikolozdz/ICP4/blob/master/documentation/task%203.png?raw=true)
+
+### Accuracy I got in this model is 58% which is higher than the previous one.
+
+***
+
+# Summary
+
+## In this ICP I learned a little bit about classification, how to use pandas, sckitlearn, and how to predict something from known Data using ML. 
